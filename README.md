@@ -18,6 +18,7 @@
 | [rp2040-mcu-design](https://github.com/bauzel/rp2040-mcu-design) | MCU board design around Raspberry Pi's RP2040 | KiCad |
 | [rf-trace-calculator](https://github.com/bauzel/rf-trace-calculator) | IPC-based PCB trace width calculator for DIY production | Python |
 | [tang-nano-9k-7404](https://github.com/bauzel/tang-nano-9k-7404) | 74xx04 inverter implemented on the Tang Nano 9K | Verilog |
+| [Verilog Uart Module](https://github.com/bauzel/Verilog-Uart-Module) | Simple Uart module written in Verilog | Verilog |
 | [7408-with-buttons](https://github.com/bauzel/7408-with-buttons) | 2-input AND gate driven by the board's two buttons | Verilog |
 
 ## 🛠️ Tools
