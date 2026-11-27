@@ -10,7 +10,7 @@
 
 ## 🔧 Currently working on
 - Custom MCU board design based on the RP2040
-- Basic digital circuits (74xx series) on the Tang Nano 9K FPGA
+- Revising Old PCBs
 
 ## 📂 Projects
 | Project | Description | Language |
